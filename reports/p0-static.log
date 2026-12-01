@@ -1,0 +1,9 @@
+T01/T02/T03/T04: live TOML, exact allowed config diff, unchanged rules, 8 role declarations
+T02: four product HEAD/status fingerprints unchanged
+T05: authoritative E01–E07 resolve; standalone seven-step reference explicitly missing
+T03: every role model/effort pair present in the live local model catalog cache
+T01/T06: codex-cli 0.160.1: strict-config accepts staged P0 keys; skills/list discovers symlink
+T10: codex-cli 0.160.1: native prompt-input isolates modules and repositories; keeps global instructions
+T01/T06: codex-cli 0.171.0-alpha.13.2: strict-config accepts staged P0 keys; skills/list discovers symlink
+T10: codex-cli 0.171.0-alpha.13.2: native prompt-input isolates modules and repositories; keeps global instructions
+No Codex turn, MCP process, credential copy, or network access used by these checks.

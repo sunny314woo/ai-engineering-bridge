@@ -1,0 +1,5 @@
+Native CLI smoke; same existing CC Switch listener and CLI route, no setting edits.
+exit: 1
+native init: {"model": "claude-opus-5-5", "custom_agents": ["eng-advanced-engineer", "eng-engineering-worker", "eng-explorer", "eng-high-risk-reviewer", "eng-implementation-worker", "eng-independent-reviewer", "eng-routine-worker", "eng-test-runner"]}
+assistant: {"model": "<synthetic>", "child": false, "tools": []}
+result: {"subtype": "success", "is_error": true, "num_turns": 1, "reported_usage_models": [], "reported_cost_usd": 0, "denial_count": 0, "alpha_literal": false, "beta_literal": false, "error_indicators": []}
